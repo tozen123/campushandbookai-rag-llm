@@ -6,6 +6,11 @@ A Retrieval Augmented Generation (RAG) system built to study and experiment with
 
 This project implements a conversational RAG chat system that processes PDF documents, creates vector embeddings, and enables natural, multi-turn conversations about document content. It maintains conversation history and context across interactions, serving as a learning project to understand RAG architecture, vector databases, and conversational LLM integration.
 
+# Screenshots
+<img width="903" height="887" alt="image" src="https://github.com/user-attachments/assets/192585d9-c06a-4230-ac90-dcb8faca62ab" />
+
+<img width="951" height="242" alt="image" src="https://github.com/user-attachments/assets/9b08e352-2e04-4e55-a82a-d981819b12b2" />
+
 ## Features
 
 - 📄 **PDF Document Processing** - Parse and chunk PDF documents for indexing
@@ -143,10 +148,6 @@ Planned improvements for serverless deployment:
   - WebSocket support for real-time conversational chat
   - Session management for maintaining conversation state
   - Batch processing endpoints for bulk operations
-
-## License
-
-[Add your license here]
 
 ## Contributing
 
