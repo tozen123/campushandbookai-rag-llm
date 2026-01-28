@@ -6,17 +6,17 @@ load_dotenv()
 # Chunking settings
 # Adjust based on the LangFuse metrics
 CHUNK_SIZE = 1024
-CHUNK_OVERLAP = 150
+CHUNK_OVERLAP = 120
 CHUNK_SEPARATOR = " "
 
 # Query engine settings
 # Adjust based on the LangFuse metrics
 SIMILARITY_TOP_K = 2
-SIMILARITY_CUTOFF = 0.15
+SIMILARITY_CUTOFF = 0.2
 RESPONSE_MODE = "compact"
 
 # LLM settings
-LLM_MODEL = "gpt-5o-mini"
+LLM_MODEL = "gpt-5-mini"
 LLM_TEMPERATURE = 0
 LLM_MAX_TOKENS = 3000
 
