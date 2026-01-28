@@ -144,10 +144,6 @@ Planned improvements for serverless deployment:
   - Session management for maintaining conversation state
   - Batch processing endpoints for bulk operations
 
-## License
-
-[Add your license here]
-
 ## Contributing
 
 This is a personal learning project. Contributions and suggestions are welcome!
